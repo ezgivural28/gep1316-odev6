@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GEP1316 Ödev 6 - Etkileşim ve Güvenlik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Etkileşimli Sayfa</h1>
+    <button id="theme-toggle" type="button">Karanlık Mod</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>İletişim ve Kayıt Formu</h2>
+      <form id="contact-form" novalidate>
+        <label for="name-input">Ad Soyad:</label>
+        <input id="name-input" name="name" type="text" />
+
+        <label for="email-input">E-posta:</label>
+        <input id="email-input" name="email" type="email" />
+
+        <button type="submit">Gönder</button>
+      </form>
+      <p id="form-feedback" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Yapılacaklar Listesi</h2>
+      <input id="todo-input" type="text" placeholder="Yeni görev yazın..." />
+      <button id="todo-add-btn" type="button">Ekle</button>
+      <ul id="todo-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
